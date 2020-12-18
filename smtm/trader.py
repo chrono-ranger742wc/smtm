@@ -16,4 +16,4 @@ class Trader():
         self.logger = LogManager.get_logger(__name__)
 
     def handle_request(self, request):
-        return TradingResult(request.request_id, request.type, None, None)
+        return TradingResult(request.id, request.type, None, None)
