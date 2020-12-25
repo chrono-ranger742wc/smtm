@@ -1,9 +1,9 @@
 import unittest
-from smtm import SimulatorTrader
+from smtm import SimulationTrader
 from unittest.mock import *
 import requests
 
-class SimulatorTraderTests(unittest.TestCase):
+class SimulationTraderTests(unittest.TestCase):
     def setUp(self):
         pass
 
@@ -11,7 +11,7 @@ class SimulatorTraderTests(unittest.TestCase):
         pass
 
     def test_handle_request_call_callback_with_result_of_market_handle_quest(self):
-        trader = SimulatorTrader()
+        trader = SimulationTrader()
         class DummyRequest():
             pass
         dummy_request = DummyRequest()
@@ -23,7 +23,7 @@ class SimulatorTraderTests(unittest.TestCase):
         trader.market.handle_request.assert_called_once_with(dummy_request)
         callback.assert_called_once_with("banana")
     def test_initialize_initialize_virtual_market(self):
-        trader = SimulatorTrader()
+        trader = SimulationTrader()
         class DummyHttp():
             pass
         http = DummyHttp()
