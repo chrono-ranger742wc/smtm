@@ -1,6 +1,5 @@
 """업비트 거래소의 실시간 거래 데이터를 제공하는 DataProvider"""
 
-import json
 import requests
 from .data_provider import DataProvider
 from .log_manager import LogManager
