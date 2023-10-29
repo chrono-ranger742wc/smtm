@@ -1,7 +1,6 @@
 import unittest
 from smtm import UpbitDataProvider
 from unittest.mock import *
-import requests
 
 
 class UpbitDataProviderIntegrationTests(unittest.TestCase):
